@@ -25,7 +25,7 @@ namespace TaskBoard.Api.Controllers
 
         [HttpGet]
         public IEnumerable<WeatherForecast> Get()
-        {
+        {   int x=0;
             var rng = new Random();
             return Enumerable.Range(1, 5).Select(index => new WeatherForecast
             {

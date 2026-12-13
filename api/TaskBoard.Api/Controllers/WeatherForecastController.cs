@@ -13,7 +13,7 @@ namespace TaskBoard.Api.Controllers
     {
         private static readonly string[] Summaries = new[]
         {
-            "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot"
+            "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy"
         };
 
         private readonly ILogger<WeatherForecastController> _logger;
